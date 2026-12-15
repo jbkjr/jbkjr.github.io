@@ -1,7 +1,7 @@
 import matter from "gray-matter"
 import remarkFrontmatter from "remark-frontmatter"
 import { QuartzTransformerPlugin } from "../types"
-import yaml from "js-yaml"
+import * as yaml from "js-yaml"
 import toml from "toml"
 import { FilePath, FullSlug, getFileExtension, slugifyFilePath, slugTag } from "../../util/path"
 import { QuartzPluginData } from "../vfile"
@@ -66,7 +66,9 @@ export const FrontMatter: QuartzTransformerPlugin<Partial<Options>> = (userOpts)
             const { data } = matter(fileData, {
               ...opts,
               engines: {
-                yaml: (s) => yaml.load(s, { schema: yaml.JSON_SCHEMA }) as object,
+                // js-yaml 5's JSON_SCHEMA is strict JSON (`~`, empty values and
+                // `True` stay strings); CORE_SCHEMA is the closest match to js-yaml 4's.
+                yaml: (s) => yaml.load(s, { schema: yaml.CORE_SCHEMA }) as object,
                 toml: (s) => toml.parse(s) as object,
               },
             })
