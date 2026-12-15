@@ -203,6 +203,9 @@ export const defaultImage: SocialImageOptions["imageStructure"] = ({
       style={{
         display: "flex",
         flexDirection: "column",
+        // satori 0.64 lays out content-box by default (0.19 did not); without this the
+        // 2.5rem padding pushes the text and footer off the 1200x630 canvas.
+        boxSizing: "border-box",
         height: "100%",
         width: "100%",
         backgroundColor: cfg.theme.colors[colorScheme].light,
@@ -273,6 +276,9 @@ export const defaultImage: SocialImageOptions["imageStructure"] = ({
         style={{
           display: "flex",
           flex: 1,
+          // Let a five-line description shrink instead of pushing the footer down
+          // (satori 0.64 honours flex items' min-height: auto).
+          minHeight: 0,
           fontSize: 36,
           color: cfg.theme.colors[colorScheme].darkgray,
           lineHeight: 1.4,
