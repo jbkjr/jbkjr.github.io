@@ -32,8 +32,7 @@ function anchorIds(tree: Root): string[] {
 
     if (node.type === "text") {
       const data = (node as Text).data as
-        | { hName?: string; hProperties?: { id?: string } }
-        | undefined
+        { hName?: string; hProperties?: { id?: string } } | undefined
       if (data?.hName === "span" && data.hProperties?.id) ids.push(data.hProperties.id)
     }
   })

@@ -4,3 +4,5 @@ node_modules
 content/dhamma/glossary.md
 package-lock.json
 content/dhamma/_working
+# prettier 3.10 splits the "![[dns records.png]]_..._" caption paragraph at its inline code spans
+docs/hosting.md
