@@ -33,7 +33,7 @@ When a Part spans multiple strata (e.g., a primarily-EBT Part containing a late-
 
 Use these labels consistently:
 
-- `Aṭṭhakavagga` (or `early Sutta Nipāta`) — earliest stratum within the Pāli canon
+- `Aṭṭhakavagga` (or `early Sutta Nipāta`) — among the earliest material within the Pāli canon
 - `EBT` — four main Nikāyas + Āgama parallels; the canonical pedagogical core
 - `EBT — systematic` — EBT material that is clearly systematizing (e.g., the explicit eightfold-path enumeration, bojjhaṅga list, the seven sets grouped as bodhipakkhiya in DN 16)
 - `EBT — late-systematic` — EBT material that is demonstrably late-developing organizing frame (e.g., the four noble truths as a master schema unifying the whole teaching)
@@ -68,7 +68,7 @@ Doctrinal stratum is not philological tidiness — it tracks real doctrinal comm
 
   This matches Monier-Williams, Apte, and the standard scholarly convention used in academic Indology (Olivelle, Bronkhorst, Edgerton, etc.). The popular forms (`karma`, `ātma`) are compound-initial allomorphs that 19th-c. theosophical and 20th-c. popular writing treated as base forms; they're not what dictionaries cite.
 
-  Exception: in compounds, the -n correctly drops by Sanskrit sandhi (`karma-yoga`, `nāma-rūpa`, `brahmavihāra`). The compound spellings stay as written. (Whether such a compound is then hyphenated or written solid is governed separately — see _Compound orthography_ below; `brahmavihāra` is solid as a lexicalized term, `nāma-rūpa` / `karma-yoga` hyphenate as paradigm/analytic compounds.)
+  Exception: in compounds, the first member correctly drops its -n (`karma-yoga`, `nāma-rūpa`, `brahmavihāra`). The compound spellings stay as written. (Whether such a compound is then hyphenated or written solid is governed separately — see _Compound orthography_ below; `brahmavihāra` is solid as a lexicalized term, `nāma-rūpa` / `karma-yoga` hyphenate as paradigm/analytic compounds.)
 
 - **Drop Vedic pitch accents** (the acute over vowels: `bráhman`, `ātmán`) unless quoting Vedic material directly. They're a Vedic-philology notation; classical Sanskrit lost the pitch accent. Disambiguate `brahman` (n., the absolute) vs. `brahman` (m., the deity/priest) using a gender label, not the accent.
 
@@ -102,7 +102,7 @@ Caveat — a thin overlay is per-term convention, not mechanical. `cetovimutti` 
 The glossary is organized **historical-developmentally within EBT first, then later systematizations in order**. _Not_ 4NT-as-master-spine; _not_ goal-first-as-Theravāda-forest-pedagogy. The spine:
 
 ```
-I.    Earliest Stratum (Pāli; Aṭṭhakavagga / Pārāyanavagga)
+I.    Among the Earliest Verses (Pāli; Aṭṭhakavagga / Pārāyanavagga)
 II.   The Goal: Nibbāna & Āsavakkhaya (Pāli; EBT)
 III.  The Gradual Training (Pāli; EBT)
         III.a Sequence (sīla → indriya-saṃvara → sati-sampajañña → santuṭṭhi → vivitta-senāsana → hindrances → jhāna → yathābhūta-ñāṇadassana → āsavakkhaya)
@@ -116,7 +116,7 @@ VI.   Understanding Experience (Pāli; EBT)
         VI.c Sense Bases (āyatana)
         VI.d Elements (dhātu)
         VI.e Form / Name-and-form
-        VI.f Mental Qualities & Functions (EBT-attested — covers proto-cetasika and structural mind-terms like citta and ñāṇa that aren't cetasika under the technical 52-cetasika typology; full Abhi. cetasika go in XI.a)
+        VI.f Mental Qualities & Functions (EBT-attested — covers proto-cetasika and structural mind-terms like citta that aren't cetasika under the technical 52-cetasika typology; full Abhi. cetasika go in XI.a)
 VII.  Dependent Origination & Causal Frame (Pāli; EBT)
         VII.a Twelve Links
         VII.b Causal-Frame Terms
