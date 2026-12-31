@@ -69,7 +69,7 @@
     "mdast-util-to-hast": "^13.2.2",
     "mdast-util-to-string": "^4.0.0",
     "micromorph": "^0.4.5",
-    "minimatch": "^11.0.12",
+    "minimatch": "^11.0.31",
     "pixi.js": "^8.23.0",
     "preact": "^11.3.0",
     "preact-render-to-string": "^6.6.5",
